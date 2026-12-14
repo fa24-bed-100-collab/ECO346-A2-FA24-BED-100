@@ -85,12 +85,4 @@ TODO. Cover these points in your own words:
 2. What Figure 4b shows that Figure 4a hides.
 3. The caveat that a group of only six countries puts on any convergence conclusion.
 
----
 
-## How to reproduce
-
-```bash
-pip install pandas numpy matplotlib scipy statsmodels
-cd code
-python a2_fa24_bed_100.py
-```
